@@ -1,0 +1,5 @@
+{
+  "name": "PayPado - HRMS SaaS",
+  "description": "A production-ready HR Management System for Indian SMBs with attendance tracking, leave management, and payroll compliance (PF, PT, HRA).",
+  "requestFramePermissions": ["geolocation"]
+}
